@@ -1,0 +1,27 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielAlexander912/WEB-Laboratorio8.git"
+  },
+  "author": "DanielAlexander912",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DanielAlexander912/WEB-Laboratorio8/issues"
+  },
+  "homepage": "https://github.com/DanielAlexander912/WEB-Laboratorio8#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "type": "module"
+}
